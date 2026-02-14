@@ -1,0 +1,13 @@
+namespace Task3_in_lab6;
+
+public class MagicScroll : Artifact
+{
+    public MagicScroll(int id) : base(id)
+    {
+    }
+
+    public override void Identify()
+    {
+        Console.WriteLine("[Magic Scroll] Це сувій з закляттям вогню.");
+    }
+}
